@@ -1,5 +1,13 @@
 # Python Engineering Projects
 
+[![Python tests](https://github.com/HamzaAmam/python-projects/actions/workflows/tests.yml/badge.svg)](https://github.com/HamzaAmam/python-projects/actions/workflows/tests.yml)
+
+**At a glance:** bisection and Newton-Raphson root finders written from scratch in Python, applied to two mechanical engineering problems and checked by 25 automated tests on every push.
+
+- Nonlinear spring: solves `1000*x + 10000*x**3 = 110` for a deflection of 0.1 m.
+- Spherical tank: solves for a liquid depth of 0.5 m in a 1 m radius tank.
+- Standard library only, Python 3.10 or newer.
+
 ## Project 01: Nonlinear Equation Solver
 
 An educational Python project connecting numerical methods with mechanical engineering. It implements **bisection** and **Newton-Raphson** from scratch, with iteration histories, input validation, automated tests, and two worked engineering calculations.
